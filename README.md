@@ -1,4 +1,4 @@
-# Kubernetes Lab 21
+# Kubernetes Lab 21.
 
 Name: Asia Etrat
 Roll Number: 21
